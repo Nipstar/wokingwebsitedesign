@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "wokingwebsitedesign.co.uk/*",
+      "zone_name": "wokingwebsitedesign.co.uk"
+    },
+    {
+      "pattern": "www.wokingwebsitedesign.co.uk/*",
+      "zone_name": "wokingwebsitedesign.co.uk"
+    }
+  ]
 }
