@@ -1,0 +1,17 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://app.cal.com https://cal.com; style-src 'self' 'unsafe-inline' https://app.cal.com; font-src 'self' data:; img-src 'self' data: https:; frame-src https://challenges.cloudflare.com https://app.cal.com https://cal.com https://weplumbit.co.uk https://plumber.3au.co.uk https://law.3au.co.uk https://locks.3au.co.uk; connect-src 'self' https://challenges.cloudflare.com https://app.cal.com https://api.cal.com https://cal.com https://auto.juxtarank.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=86400
+
+# keep preview copies out of search engines
+https://:worker.0xnipsta.workers.dev/*
+  X-Robots-Tag: noindex
